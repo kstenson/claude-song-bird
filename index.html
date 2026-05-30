@@ -6,8 +6,15 @@
   <title>Song Bird — the world, set to music</title>
   <meta name="description" content="A daily generative song and lyrics, composed from the tone of the day." />
   <link rel="stylesheet" href="styles.css" />
-  <!-- Tone.js: in-browser synthesis, no audio files needed -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"></script>
+  <!-- Tone.js: in-browser synthesis, no audio files needed.
+       Self-hosted so audio works even when external CDNs are blocked;
+       falls back to the CDN only if the local copy is missing. -->
+  <script src="tone.min.js"></script>
+  <script>
+    window.Tone || document.write(
+      '<script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.js"><\/script>'
+    );
+  </script>
 </head>
 <body>
   <main class="stage">
@@ -31,6 +38,11 @@
     <section class="summary">
       <p id="summary">…</p>
     </section>
+
+    <nav id="archive" class="archive" hidden>
+      <label for="history">Previous days</label>
+      <select id="history" aria-label="Browse previous days"></select>
+    </nav>
 
     <section id="lyrics" class="lyrics"></section>
 
