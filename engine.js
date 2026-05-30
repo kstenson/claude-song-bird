@@ -12,11 +12,19 @@ let playing = false;
 
 const $ = (id) => document.getElementById(id);
 
-async function loadSong() {
-  // Cache-bust so a freshly regenerated song.json is picked up.
-  const res = await fetch("song.json?t=" + Date.now());
-  if (!res.ok) throw new Error("Could not load song.json");
+// Cache-bust so freshly regenerated files are picked up.
+async function loadJSON(url) {
+  const res = await fetch(url + (url.includes("?") ? "&" : "?") + "t=" + Date.now());
+  if (!res.ok) throw new Error("Could not load " + url);
   return res.json();
+}
+
+async function loadIndex() {
+  return loadJSON("songs/index.json");
+}
+
+async function loadSong(date) {
+  return loadJSON("songs/" + date + ".json");
 }
 
 function applyTheme(song) {
@@ -68,6 +76,31 @@ function render(song) {
     });
     wrap.appendChild(block);
   });
+}
+
+function renderHistory(index, currentDate) {
+  const wrap = $("archive");
+  const sel = $("history");
+  if (!wrap || !sel) return;
+  const days = (index && index.days) || [];
+  // Only show the picker once there's more than one day to browse.
+  if (days.length < 2) { wrap.hidden = true; return; }
+  wrap.hidden = false;
+  sel.innerHTML = "";
+  days.forEach((d) => {
+    const opt = document.createElement("option");
+    opt.value = d.date;
+    const label = new Date(d.date + "T00:00:00").toLocaleDateString(undefined, {
+      month: "short", day: "numeric", year: "numeric",
+    });
+    opt.textContent = label + " — " + (d.title || "Untitled");
+    if (d.date === currentDate) opt.selected = true;
+    sel.appendChild(opt);
+  });
+  sel.onchange = () => {
+    // Navigate by date; a reload cleanly resets the audio engine.
+    window.location.search = "?date=" + encodeURIComponent(sel.value);
+  };
 }
 
 /* ---- Audio arrangement ---------------------------------------------- */
@@ -195,9 +228,18 @@ async function togglePlay() {
 
 (async function init() {
   try {
-    SONG = await loadSong();
+    const index = await loadIndex();
+    const days = (index && index.days) || [];
+    if (!days.length) throw new Error("No songs in the archive yet.");
+
+    // Pick the requested day (?date=YYYY-MM-DD) if valid, else the newest.
+    const want = new URLSearchParams(window.location.search).get("date");
+    const date = days.some((d) => d.date === want) ? want : days[0].date;
+
+    SONG = await loadSong(date);
     applyTheme(SONG);
     render(SONG);
+    renderHistory(index, date);
     $("play").addEventListener("click", togglePlay);
   } catch (e) {
     $("title").textContent = "Couldn't load today's song";

@@ -6,8 +6,18 @@ session on this repo each day with a prompt like:
 > Follow DAILY.md to generate today's Song Bird entry and push it.
 
 The engine (`engine.js`) and page (`index.html`) never change. Each day you
-only regenerate **`song.json`** and push it. GitHub Pages redeploys
-automatically.
+write a **new dated file** in `songs/`, rebuild the archive index, and push.
+GitHub Pages redeploys automatically. Every past day stays browsable from the
+"Previous days" picker on the page.
+
+## Archive layout
+
+| Path | Role |
+|------|------|
+| `songs/YYYY-MM-DD.json` | One file per day — the full song (schema below). **This is the day's deliverable.** |
+| `songs/index.json` | Auto-generated manifest of all days (newest first). Don't hand-edit. |
+| `song.json` | Auto-generated mirror of the newest day (kept for backward compatibility). |
+| `build-index.js` | Regenerates `songs/index.json` and `song.json` from the dated files. |
 
 ## Steps
 
@@ -23,9 +33,13 @@ automatically.
    news summary set to rhyme.
 5. **Compose** a chord progression, bassline, melody, and (optionally) drums
    as step arrays in the key/scale you picked.
-6. **Write `song.json`** (schema below). Set `"generatedBy": "world-mode-score"`
-   and `"date"` to today (the user's locale date).
-7. **Commit & push** to the working branch. Keep the commit message short,
+6. **Write `songs/<today>.json`** (schema below) — e.g. `songs/2026-05-31.json`.
+   Set `"generatedBy": "world-mode-score"` and `"date"` to today (the user's
+   locale date). Never overwrite a previous day's file.
+7. **Rebuild the index.** Run `node build-index.js`. This regenerates
+   `songs/index.json` and refreshes the root `song.json` mirror. Don't edit
+   those two by hand.
+8. **Commit & push** to the working branch. Keep the commit message short,
    e.g. `song: 2026-05-31 — <title>`.
 
 ## Tone → style mapping (guidance, not rules)
@@ -73,4 +87,5 @@ Map the page's numeric score (if any) onto `mood.score` in **-1..1**
 - Keep notes inside the chosen key/scale so layers stay consonant.
 - The sequences loop independently and indefinitely, so make their lengths
   line up musically (e.g. chords 4 bars, melody 4 bars of 8th-notes = 32 steps).
-- Validate the JSON before committing (`python3 -m json.tool song.json`).
+- Validate the JSON before committing
+  (`python3 -m json.tool songs/<today>.json`), then run `node build-index.js`.

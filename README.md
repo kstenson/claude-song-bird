@@ -12,9 +12,16 @@ no audio files involved.
 |------|------|
 | `index.html` | The page (GitHub Pages serves this). |
 | `styles.css` | Styling; themes itself from the day's mood palette. |
-| `engine.js` | Reads `song.json` and plays it with Tone.js. **Never changes.** |
-| `song.json` | The day's song — mood, style, music, and lyrics. **Regenerated daily.** |
-| `DAILY.md` | The playbook the daily routine follows to regenerate `song.json`. |
+| `tone.min.js` | Self-hosted Tone.js, so audio works even when external CDNs are blocked. |
+| `engine.js` | Reads the archive and plays the selected day with Tone.js. **Never changes.** |
+| `songs/YYYY-MM-DD.json` | One song per day — mood, style, music, and lyrics. **A new one is added daily.** |
+| `songs/index.json` | Auto-generated manifest of every day (powers the "Previous days" picker). |
+| `song.json` | Auto-generated mirror of the newest day (backward compatibility). |
+| `build-index.js` | Rebuilds `songs/index.json` + `song.json` from the dated files. |
+| `DAILY.md` | The playbook the daily routine follows to add each day's song. |
+
+Visitors land on the newest day; the **Previous days** dropdown (and a
+`?date=YYYY-MM-DD` URL) opens any past entry from the archive.
 
 ## Publishing on GitHub Pages
 
@@ -33,5 +40,3 @@ Set up a recurring trigger that starts a Claude session with:
 `kstenson.github.io` so the routine can read the source page. Without it the
 fetch is blocked and the song can't be generated from real data.
 
-The file currently shipped is a **demo song** so the page works before the live
-feed is connected.
