@@ -39,8 +39,10 @@ GitHub Pages redeploys automatically. Every past day stays browsable from the
 7. **Rebuild the index.** Run `node build-index.js`. This regenerates
    `songs/index.json` and refreshes the root `song.json` mirror. Don't edit
    those two by hand.
-8. **Commit & push** to the working branch. Keep the commit message short,
-   e.g. `song: 2026-05-31 — <title>`.
+8. **Commit & push to `main`.** GitHub Pages deploys from `main`, so commit
+   the new day's file (plus the regenerated `songs/index.json` and `song.json`)
+   straight to `main` and push — no feature branch, no PR. Keep the commit
+   message short, e.g. `song: 2026-05-31 — <title>`.
 
 ## Tone → style mapping (guidance, not rules)
 
