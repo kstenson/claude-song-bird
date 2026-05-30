@@ -1,0 +1,90 @@
+{
+  "date": "2026-05-30",
+  "source": "https://kstenson.github.io/world-mode-score/",
+  "generatedBy": "demo",
+  "title": "Provisional Light",
+  "mood": {
+    "label": "Hopeful, a little restless",
+    "score": 0.35,
+    "summary": "A placeholder reading of the day. This demo song ships so the page works before the live data feed is connected. Once the network allowlist permits kstenson.github.io, the daily routine replaces this with a real song generated from the day's world-mode-score.",
+    "palette": {
+      "bg": "#0d1b2a",
+      "bg2": "#1b263b",
+      "accent": "#7ee0c8",
+      "accent2": "#f4a261",
+      "text": "#e6edf3"
+    }
+  },
+  "style": {
+    "genre": "ambient folk-pop",
+    "key": "C",
+    "scale": "lydian",
+    "bpm": 92,
+    "swing": 0.1
+  },
+  "fx": {
+    "reverb": 0.35,
+    "filter": 2600
+  },
+  "chords": {
+    "subdivision": "1m",
+    "steps": [
+      ["C3", "E3", "G3", "B3"],
+      ["G2", "B2", "D3", "F#3"],
+      ["A2", "C3", "E3", "G3"],
+      ["F2", "A2", "C3", "E3"]
+    ]
+  },
+  "bass": {
+    "subdivision": "4n",
+    "steps": [
+      "C2", null, "C2", "G2",
+      "G1", null, "G1", "D2",
+      "A1", null, "A1", "E2",
+      "F1", null, "F1", "C2"
+    ]
+  },
+  "melody": {
+    "subdivision": "8n",
+    "steps": [
+      "G4", null, "E4", "G4", "A4", null, "B4", null,
+      "D5", null, "B4", "A4", "G4", null, "F#4", null,
+      "E4", "G4", "A4", null, "C5", null, "B4", "A4",
+      "G4", null, "E4", "D4", "C4", null, null, null
+    ]
+  },
+  "drums": {
+    "subdivision": "8n",
+    "kick":  ["x", null, null, null, "x", null, null, null],
+    "hat":   [null, null, "x", null, null, null, "x", null]
+  },
+  "lyrics": [
+    {
+      "section": "Verse 1",
+      "lines": [
+        "Morning comes in on a borrowed key,",
+        "half a question, half a melody.",
+        "The wires hum a number for the day —",
+        "I hold it up to see which way it leans."
+      ]
+    },
+    {
+      "section": "Chorus",
+      "lines": [
+        "Provisional light, provisional song,",
+        "we sing the world the way it comes along.",
+        "Not too certain, not too far —",
+        "just bright enough to show us where we are."
+      ]
+    },
+    {
+      "section": "Verse 2",
+      "lines": [
+        "Somewhere a signal turns a shade of green,",
+        "a small good thing inside the machine.",
+        "We'll take the reading, take the tone,",
+        "and make a little music of our own."
+      ]
+    }
+  ]
+}
