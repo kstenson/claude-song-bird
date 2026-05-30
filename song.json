@@ -1,89 +1,99 @@
 {
   "date": "2026-05-30",
   "source": "https://kstenson.github.io/world-mode-score/",
-  "generatedBy": "demo",
-  "title": "Provisional Light",
+  "generatedBy": "world-mode-score",
+  "title": "The Day Holds Its Breath",
   "mood": {
-    "label": "Hopeful, a little restless",
-    "score": 0.35,
-    "summary": "A placeholder reading of the day. This demo song ships so the page works before the live data feed is connected. Once the network allowlist permits kstenson.github.io, the daily routine replaces this with a real song generated from the day's world-mode-score.",
+    "label": "Uneasy calm",
+    "score": 0.06,
+    "summary": "A watchful day balanced on a knife's edge — a paper-thin U.S.–Iran ceasefire and climate alarms pull down while tentative Hormuz talks, record markets, and a run of public-health and science wins pull up, leaving real danger and real hope with no resolution yet.",
     "palette": {
-      "bg": "#0d1b2a",
-      "bg2": "#1b263b",
-      "accent": "#7ee0c8",
-      "accent2": "#f4a261",
-      "text": "#e6edf3"
+      "bg": "#131826",
+      "bg2": "#241a33",
+      "accent": "#f2b66d",
+      "accent2": "#6fb6c9",
+      "text": "#e8edf4"
     }
   },
   "style": {
-    "genre": "ambient folk-pop",
-    "key": "C",
-    "scale": "lydian",
+    "genre": "downtempo / dark electronic",
+    "key": "A",
+    "scale": "dorian",
     "bpm": 92,
-    "swing": 0.1
+    "swing": 0.12
   },
   "fx": {
-    "reverb": 0.35,
-    "filter": 2600
+    "reverb": 0.42,
+    "filter": 2200
   },
   "chords": {
     "subdivision": "1m",
     "steps": [
-      ["C3", "E3", "G3", "B3"],
-      ["G2", "B2", "D3", "F#3"],
-      ["A2", "C3", "E3", "G3"],
-      ["F2", "A2", "C3", "E3"]
+      ["A3", "C4", "E4", "G4"],
+      ["D3", "F#3", "A3", "C4"],
+      ["E3", "G3", "B3", "D4"],
+      ["G3", "B3", "D4", "F#4"]
     ]
   },
   "bass": {
     "subdivision": "4n",
     "steps": [
-      "C2", null, "C2", "G2",
-      "G1", null, "G1", "D2",
-      "A1", null, "A1", "E2",
-      "F1", null, "F1", "C2"
+      "A2", "A2", "E2", "G2",
+      "D2", "D2", "A2", "C3",
+      "E2", "E2", "B2", "D3",
+      "G2", "G2", "D2", "F#2"
     ]
   },
   "melody": {
     "subdivision": "8n",
     "steps": [
-      "G4", null, "E4", "G4", "A4", null, "B4", null,
-      "D5", null, "B4", "A4", "G4", null, "F#4", null,
-      "E4", "G4", "A4", null, "C5", null, "B4", "A4",
-      "G4", null, "E4", "D4", "C4", null, null, null
+      "E4", null, "G4", "A4", null, "B4", "A4", null,
+      "F#4", null, "A4", null, "F#4", "E4", null, "D4",
+      "E4", null, "G4", "B4", null, "A4", "G4", null,
+      "F#4", null, "D4", "E4", null, "F#4", null, null
     ]
   },
   "drums": {
     "subdivision": "8n",
-    "kick":  ["x", null, null, null, "x", null, null, null],
-    "hat":   [null, null, "x", null, null, null, "x", null]
+    "kick": [
+      "x", null, null, null, "x", null, null, null,
+      "x", null, null, null, "x", null, null, null,
+      "x", null, null, null, "x", null, null, null,
+      "x", null, null, null, "x", null, "x", null
+    ],
+    "hat": [
+      null, "x", null, "x", null, "x", null, "x",
+      null, "x", null, "x", null, "x", null, "x",
+      null, "x", null, "x", null, "x", null, "x",
+      null, "x", null, "x", null, "x", null, "x"
+    ]
   },
   "lyrics": [
     {
       "section": "Verse 1",
       "lines": [
-        "Morning comes in on a borrowed key,",
-        "half a question, half a melody.",
-        "The wires hum a number for the day —",
-        "I hold it up to see which way it leans."
-      ]
-    },
-    {
-      "section": "Chorus",
-      "lines": [
-        "Provisional light, provisional song,",
-        "we sing the world the way it comes along.",
-        "Not too certain, not too far —",
-        "just bright enough to show us where we are."
+        "Four hundred names the wire won't stop counting,",
+        "a ceasefire only paper believes.",
+        "Gaza under orders, Beirut under thunder —",
+        "the strait still holds, if hope still breathes."
       ]
     },
     {
       "section": "Verse 2",
       "lines": [
-        "Somewhere a signal turns a shade of green,",
-        "a small good thing inside the machine.",
-        "We'll take the reading, take the tone,",
-        "and make a little music of our own."
+        "Algeria wakes to eyes that can see,",
+        "the Nikkei climbs to a number like a prayer.",
+        "In a lab the light is learning to think,",
+        "while the heat keeps rising everywhere."
+      ]
+    },
+    {
+      "section": "Chorus",
+      "lines": [
+        "So we hold the day like a glass too full —",
+        "real danger, real morning, no answer yet.",
+        "Cloud on the water, sun on the rail,",
+        "caught between the siren and the sunset."
       ]
     }
   ]
