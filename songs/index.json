@@ -1,8 +1,17 @@
 {
   "generatedBy": "world-mode-score",
-  "updated": "2026-05-30",
-  "count": 1,
+  "updated": "2026-05-31",
+  "count": 2,
   "days": [
+    {
+      "date": "2026-05-31",
+      "title": "What the Heat Remembers",
+      "genre": "folk-electronic / downtempo",
+      "mood": {
+        "label": "Uneasy calm",
+        "score": 0.06
+      }
+    },
     {
       "date": "2026-05-30",
       "title": "The Day Holds Its Breath",

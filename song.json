@@ -1,56 +1,56 @@
 {
-  "date": "2026-05-30",
+  "date": "2026-05-31",
   "source": "https://kstenson.github.io/world-mode-score/",
   "generatedBy": "world-mode-score",
-  "title": "The Day Holds Its Breath",
+  "title": "What the Heat Remembers",
   "mood": {
     "label": "Uneasy calm",
     "score": 0.06,
-    "summary": "A watchful day balanced on a knife's edge — a paper-thin U.S.–Iran ceasefire and climate alarms pull down while tentative Hormuz talks, record markets, and a run of public-health and science wins pull up, leaving real danger and real hope with no resolution yet.",
+    "summary": "A world at 53/100 — light-based computing breakthroughs and a tentative Hormuz opening nudge upward while climate alarms hit 39/100 and conflict casualties mount past 420, leaving no comfortable resting place.",
     "palette": {
-      "bg": "#131826",
-      "bg2": "#241a33",
-      "accent": "#f2b66d",
-      "accent2": "#6fb6c9",
-      "text": "#e8edf4"
+      "bg": "#0e1a1a",
+      "bg2": "#1a2c1a",
+      "accent": "#e8a060",
+      "accent2": "#4eb88a",
+      "text": "#e8f0ec"
     }
   },
   "style": {
-    "genre": "downtempo / dark electronic",
-    "key": "A",
+    "genre": "folk-electronic / downtempo",
+    "key": "D",
     "scale": "dorian",
-    "bpm": 92,
-    "swing": 0.12
+    "bpm": 96,
+    "swing": 0.1
   },
   "fx": {
-    "reverb": 0.42,
-    "filter": 2200
+    "reverb": 0.38,
+    "filter": 2400
   },
   "chords": {
     "subdivision": "1m",
     "steps": [
+      ["D3", "F3", "A3", "C4"],
+      ["G3", "B3", "D4", "F4"],
       ["A3", "C4", "E4", "G4"],
-      ["D3", "F#3", "A3", "C4"],
-      ["E3", "G3", "B3", "D4"],
-      ["G3", "B3", "D4", "F#4"]
+      ["C3", "E3", "G3", "B3"]
     ]
   },
   "bass": {
     "subdivision": "4n",
     "steps": [
-      "A2", "A2", "E2", "G2",
       "D2", "D2", "A2", "C3",
-      "E2", "E2", "B2", "D3",
-      "G2", "G2", "D2", "F#2"
+      "G2", "G2", "D2", "F2",
+      "A2", "A2", "E2", "G2",
+      "C2", "C2", "G2", "B2"
     ]
   },
   "melody": {
     "subdivision": "8n",
     "steps": [
-      "E4", null, "G4", "A4", null, "B4", "A4", null,
-      "F#4", null, "A4", null, "F#4", "E4", null, "D4",
-      "E4", null, "G4", "B4", null, "A4", "G4", null,
-      "F#4", null, "D4", "E4", null, "F#4", null, null
+      "D4", null, "F4", "A4", null, "C5", "B4", null,
+      "A4", null, "B4", null, "A4", "G4", null, "F4",
+      "A4", null, "C5", "D5", null, "C5", "A4", null,
+      "G4", null, "F4", "A4", null, "G4", null, null
     ]
   },
   "drums": {
@@ -59,7 +59,7 @@
       "x", null, null, null, "x", null, null, null,
       "x", null, null, null, "x", null, null, null,
       "x", null, null, null, "x", null, null, null,
-      "x", null, null, null, "x", null, "x", null
+      "x", null, null, null, "x", null, null, null
     ],
     "hat": [
       null, "x", null, "x", null, "x", null, "x",
@@ -72,28 +72,28 @@
     {
       "section": "Verse 1",
       "lines": [
-        "Four hundred names the wire won't stop counting,",
-        "a ceasefire only paper believes.",
-        "Gaza under orders, Beirut under thunder —",
-        "the strait still holds, if hope still breathes."
+        "The air above South Asia holds its heat like a question,",
+        "thirty-nine in the climate column — alarming, not improving.",
+        "A threshold we keep naming but can't cross back from,",
+        "while the forecast turns red and the summer keeps moving."
       ]
     },
     {
       "section": "Verse 2",
       "lines": [
-        "Algeria wakes to eyes that can see,",
-        "the Nikkei climbs to a number like a prayer.",
-        "In a lab the light is learning to think,",
-        "while the heat keeps rising everywhere."
+        "In Osaka light learns to carry a little thought,",
+        "a photon threading logic where electrons used to go.",
+        "Four hundred names a ceasefire didn't hold —",
+        "and the record Nikkei climbs and doesn't want to know."
       ]
     },
     {
       "section": "Chorus",
       "lines": [
-        "So we hold the day like a glass too full —",
-        "real danger, real morning, no answer yet.",
-        "Cloud on the water, sun on the rail,",
-        "caught between the siren and the sunset."
+        "What the heat remembers the ledger won't show,",
+        "the degree-and-a-half we traded for a comfortable year.",
+        "Tech and hope on one side, fire on the other —",
+        "fifty-three out of a hundred, and we're still here."
       ]
     }
   ]
